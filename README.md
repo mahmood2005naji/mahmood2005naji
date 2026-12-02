@@ -1,74 +1,125 @@
 
-<h1 align="center">Hi, I'm Mahmood Naji 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Computer Systems Engineering Student | Aspiring Data Analyst
-</h3>
+# Mahmood Naji 👋
 
-<p align="center">
-Turning data into insights through Python, SQL, Excel, Power BI and Tableau.
-</p>
+### Computer Systems Engineering Student | Aspiring Data Analyst
+
+Turning Data Into Meaningful Insights 📊
+
+<a href="https://www.linkedin.com/in/mahmoodnaji"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://public.tableau.com/app/profile/mahmood.naji/vizzes"><img src="https://img.shields.io/badge/Tableau-Portfolio-E97627?style=flat&logo=tableau&logoColor=white" /></a>
+<a href="mailto:mahmoodenaji2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+
+</div>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Systems Engineering Student at Al-Azhar University.
-- 📊 Building my career in Data Analysis.
-- 🐍 Python Developer and Trainer.
-- 👨‍🏫 Trained 15+ students in Python fundamentals.
-- 📈 Interested in data visualization, business intelligence and analytical problem-solving.
-- 🚀 Learning by building practical, real-world projects.
+Computer Systems Engineering student passionate about Data Analysis, Business Intelligence, and solving real-world problems through data.
 
+- 🎓 Al-Azhar University
+- 🐍 Python Developer & Trainer
+- 👨‍🏫 Trained 15+ students in Python
+- 📊 Focused on Data Analysis & Visualization
 
-<h2>🛠️ Tech Stack</h2>
+---
 
-<h3>Programming & Data Analysis</h3>
-<p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="45" height="45" alt="Python"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="45" height="45" alt="Pandas"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="45" height="45" alt="NumPy"/>
-</p>
+### 🛠️ Tech Stack
 
-<h3>Business Intelligence & Visualization</h3>
-<p>
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="45" height="45" alt="Power BI"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/tableau/E97627" width="45" height="45" alt="Tableau"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="45" height="45" alt="Excel"/>
-</p>
+<div align="center">
 
-<h3>Database & Development Tools</h3>
-<p>
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" height="45" alt="MySQL"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" width="45" height="45" alt="Git"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/github/181717" width="45" height="45" alt="GitHub"/>
-</p>
+| Programming & Analysis | Business Intelligence | Tools & Databases |
+|:---:|:---:|:---:|
+| <img src="https://cdn.simpleicons.org/python/3776AB" width="35"/> <img src="https://cdn.simpleicons.org/pandas/150458" width="35"/> <img src="https://cdn.simpleicons.org/numpy/013243" width="35"/> | <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="35"/> <img src="https://cdn.simpleicons.org/tableau/E97627" width="35"/> <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="35"/> | <img src="https://cdn.simpleicons.org/mysql/4479A1" width="35"/> <img src="https://cdn.simpleicons.org/git/F05032" width="35"/> <img src="https://cdn.simpleicons.org/github/181717" width="35"/> |
+| Python · Pandas · NumPy | Power BI · Tableau · Excel | SQL · Git · GitHub |
 
+</div>
 
-### 📂 Featured Projects
+---
 
-**1. Health Insurance Dashboard**
-- Interactive 3-page Power BI dashboard.
-- Analyzing insurance charges and their influencing factors.
-- Explored smoking, age, BMI and regional differences.
+### 🚀 Featured Projects
 
-**2. U.S. Retail Sales Analysis (2015–2018)**
-- Three-page Tableau dashboard.
-- Analyzed four years of retail sales data.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**📊 Health Insurance Dashboard**
+
+Power BI · Data Analysis
+
+- Interactive 3-page dashboard.
+- Analyzed 1,338 insurance records.
+- Explored age, BMI, smoking and regional factors.
+
+[View Repository →](https://github.com/mahmood2005naji/health-insurance-dashboard)
+
+</td>
+<td width="50%" valign="top">
+
+**📈 U.S. Retail Sales Analysis**
+
+Tableau · Business Intelligence
+
+- Three-page interactive dashboard.
+- Analyzed 2015–2018 retail sales.
 - Explored sales performance and profitability.
 
-**3. Humanitarian Aid Tracker**
-- Python-based project.
-- Managing and tracking humanitarian aid inventory.
+[View Repository →](https://github.com/mahmood2005naji/Sales-Analysis-of-a-U.S.-Retail-Store-2015-2018-)
 
-### 📫 Connect With Me
+[Tableau Portfolio →](https://public.tableau.com/app/profile/mahmood.naji/vizzes)
 
-- LinkedIn: https://www.linkedin.com/in/mahmoodnaji
-- Tableau Public: https://public.tableau.com/app/profile/mahmood.naji/vizzes
-- Email: mahmoodenaji2005@gmail.com
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🐍 Humanitarian Aid Tracker**
+
+Python · Software Development
+
+- Python-based inventory management project.
+- Organizing and tracking humanitarian aid.
+
+[View Repository →](https://github.com/mahmood2005naji/Humanitarian-Aid-Tracke)
+
+</td>
+<td width="50%" valign="top">
+
+**🎯 Current Focus**
+
+- Improving SQL & Power BI.
+- Developing analytical skills.
+- Building real-world data projects.
+- Learning through practical experience.
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mahmoodnaji">
+<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" />
+</a>
+&nbsp;&nbsp;
+<a href="https://public.tableau.com/app/profile/mahmood.naji/vizzes">
+<img src="https://cdn.simpleicons.org/tableau/E97627" width="30" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:mahmoodenaji2005@gmail.com">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/mahmood2005naji">
+<img src="https://cdn.simpleicons.org/github/181717" width="30" />
+</a>
+
+**Learning by doing. Improving one project at a time. 🚀**
+
+</div>
