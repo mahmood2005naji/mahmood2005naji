@@ -28,17 +28,28 @@ Computer Systems Engineering student passionate about Data Analysis, Business In
 
 ### 🛠️ Tech Stack
 
-<div align="center">
+<h3>💻 Programming & Data Analysis</h3>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
-| Programming & Analysis | Business Intelligence | Tools & Databases |
-|:---:|:---:|:---:|
-| <img src="https://cdn.simpleicons.org/python/3776AB" width="35"/> <img src="https://cdn.simpleicons.org/pandas/150458" width="35"/> <img src="https://cdn.simpleicons.org/numpy/013243" width="35"/> | <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="35"/> <img src="https://cdn.simpleicons.org/tableau/E97627" width="35"/> <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="35"/> | <img src="https://cdn.simpleicons.org/mysql/4479A1" width="35"/> <img src="https://cdn.simpleicons.org/git/F05032" width="35"/> <img src="https://cdn.simpleicons.org/github/181717" width="35"/> |
-| Python · Pandas · NumPy | Power BI · Tableau · Excel | SQL · Git · GitHub |
+<h3>📊 Business Intelligence & Visualization</h3>
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
 
-</div>
+<h3>🗄️ Database & Development Tools</h3>
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ---
-
 ### 🚀 Featured Projects
 
 <table>
@@ -102,24 +113,15 @@ Python · Software Development
 
 ### 🤝 Let's Connect
 
-<div align="center">
 
-<a href="https://www.linkedin.com/in/mahmoodnaji">
-<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" />
-</a>
-&nbsp;&nbsp;
-<a href="https://public.tableau.com/app/profile/mahmood.naji/vizzes">
-<img src="https://cdn.simpleicons.org/tableau/E97627" width="30" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:mahmoodenaji2005@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/mahmood2005naji">
-<img src="https://cdn.simpleicons.org/github/181717" width="30" />
-</a>
-
-**Learning by doing. Improving one project at a time. 🚀**
-
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/mahmoodnaji">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://public.tableau.com/app/profile/mahmood.naji/vizzes">
+    <img src="https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  </a>
+  <a href="mailto:mahmoodenaji2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
