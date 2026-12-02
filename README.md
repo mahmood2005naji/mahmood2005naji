@@ -20,14 +20,36 @@ Turning data into insights through Python, SQL, Excel, Power BI and Tableau.
 - 📈 Interested in data visualization, business intelligence and analytical problem-solving.
 - 🚀 Learning by building practical, real-world projects.
 
-### 🛠️ Technical Skills
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Databases:** SQL
-- **Visualization:** Power BI, Tableau, Matplotlib
-- **Spreadsheets:** Microsoft Excel
-- **Tools:** Git, GitHub
+<h2>🛠️ Tech Stack</h2>
+
+<h3>Programming & Data Analysis</h3>
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="45" height="45" alt="Python"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="45" height="45" alt="Pandas"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="45" height="45" alt="NumPy"/>
+</p>
+
+<h3>Business Intelligence & Visualization</h3>
+<p>
+  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="45" height="45" alt="Power BI"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/tableau/E97627" width="45" height="45" alt="Tableau"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="45" height="45" alt="Excel"/>
+</p>
+
+<h3>Database & Development Tools</h3>
+<p>
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" height="45" alt="MySQL"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="45" height="45" alt="Git"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/github/181717" width="45" height="45" alt="GitHub"/>
+</p>
+
 
 ### 📂 Featured Projects
 
