@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Mahmood Naji 
@@ -95,6 +94,21 @@ Python · Software Development
 
 </td>
 <td width="50%" valign="top">
+
+**🎓 Student Dropout Analysis**
+
+Python · Data Analysis
+
+- Analyzed 4,424 students from Kaggle using only Python.
+- Explored financial factors, age, gender and first-semester performance.
+- Statistical tests: Chi-square and Mann-Whitney.
+
+[View Repository →](https://github.com/mahmood2005naji/student-dropout-analysis)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 **🎯 Current Focus**
 
